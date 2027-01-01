@@ -1,0 +1,1 @@
+{"name":"cinesync-cloud","version":"0.3.0","private":true,"type":"module","scripts":{"start":"node server.js"},"engines":{"node":"22.x"},"dependencies":{"fastify":"^5.0.0","socket.io":"^4.8.1","livekit-server-sdk":"^2.0.0"}}
